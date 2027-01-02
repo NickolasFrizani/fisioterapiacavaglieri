@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Exercícios para a coluna | Fisioterapia Cavaglieri</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><meta name="theme-color" content="#0a3f40"><link rel="icon" href="/e/simbolo.png">
+<style>
+@font-face{font-family:Figtree;font-weight:400;src:url(/e/figtree400.ttf);font-display:swap}@font-face{font-family:Figtree;font-weight:700;src:url(/e/figtree700.ttf);font-display:swap}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#0f2c2d;font:400 17px/1.5 Figtree,system-ui,sans-serif}.w{max-width:680px;margin:auto;padding:0 20px}h1,h2{line-height:1.12;margin:0;text-wrap:balance}p{margin:0}a{color:#0f5e5c}:focus-visible{outline:3px solid #c9a44a;outline-offset:3px}
+header{background:#0a3f40;color:#fff;padding:24px 0 30px}header h1{font-size:34px;margin-top:14px}header p{color:#cfe3e0}header p+h1+p{margin-top:10px}
+.av{background:#eef6f5;padding:18px 0}.g{font-size:25px;margin:40px 0 0}ul.l{list-style:none;margin:0;padding:0}.l>li{padding:28px 0;border-bottom:1px solid #d8e8e6;scroll-margin-top:12px}.l h2{font-size:25px}.ds{font-weight:700;color:#0f5e5c;margin:4px 0 12px}.mv{aspect-ratio:640/506;background:#cbdfda;border-radius:16px;overflow:hidden}.mv video{width:100%;height:100%;object-fit:cover;display:block}ol{padding-left:22px;margin:14px 0 0}ol li{margin:5px 0}
+.l>li:target h2{color:#0f5e5c}.al{background:#eef6f5;padding:30px 0;margin-top:36px}.al p{margin-top:10px}.b{display:flex;align-items:center;justify-content:center;min-height:54px;margin-top:20px;border-radius:999px;background:#0f5e5c;color:#fff;font-weight:700;text-decoration:none;padding:10px 20px;text-align:center}footer{padding:24px 0 50px;font-size:15px;color:#445d5d}
+</style></head><body>
+<header><div class="w"><p>Fisioterapia Cavaglieri</p><h1>Exercícios simples para a coluna</h1><p>O boneco mostra o movimento. Faça devagar, no seu ritmo.</p></div></header>
+<div class="av"><div class="w"><p><b>Antes de começar:</b> se você tem dor forte, está grávida, fez cirurgia recente ou tem alguma doença que limita exercício, converse antes com um profissional de saúde.</p></div></div>
+<main class="w" id="m"></main>
+<div class="al"><div class="w"><h2>Quando parar</h2><p>Pare se a dor aumentar, descer pela perna ou pelo braço, ou se vier tontura ou formigamento.</p><p><b>Vá ao pronto-socorro</b> se houver perda de força que piora, dormência entre as pernas ou dificuldade nova para urinar ou evacuar.</p><p><b>Ligue 192</b> se vier dor no peito, falta de ar, fala enrolada ou fraqueza de um lado do corpo.</p><a class="b" href="https://wa.me/5519993297747?text=Ol%C3%A1%2C%20Nickolas!%20Vim%20pela%20cartilha%20da%20coluna%20e%20quero%20tirar%20uma%20d%C3%BAvida." target="_blank" rel="noopener">Falar com o fisioterapeuta</a></div></div>
+<footer class="w"><p>Nickolas Eichy Cavaglieri Frizani, fisioterapeuta, CREFITO-3/414319-F. WhatsApp (19) 99329-7747.</p><p style="margin-top:8px">Orientação geral. Não substitui avaliação individual.</p></footer>
+<script src="/e/dados.js"></script><script>
+{const X=DADOS.X,G=[['Em pé ou na cadeira',['levanta','parede','ponta','abdu']],['No chão, em um colchonete',['bascula','ponte','perdig','inseto']],['Pausas rápidas no trabalho',['extpe','retra','torax']]],
+D={levanta:'2 séries de 8 vezes',parede:'2 séries de 6 vezes, segurando 5 segundos',ponta:'2 séries de 10 vezes',abdu:'2 séries de 8 vezes de cada lado',bascula:'2 séries de 8 vezes, segurando 5 segundos',ponte:'2 séries de 8 vezes, segurando 3 segundos',perdig:'2 séries de 6 vezes de cada lado, segurando 3 segundos',inseto:'2 séries de 6 vezes de cada lado',extpe:'8 vezes, devagar',retra:'8 vezes, segurando 3 segundos',torax:'8 vezes, devagar'};
+document.getElementById('m').innerHTML=G.map(([t,a])=>`<h2 class="g">${t}</h2><ul class="l">`+a.map(k=>`<li id="${k}"><h2>${X[k].n}</h2><p class="ds">${D[k]}</p><div class="mv"><video src="/e/m/${k}.mp4" poster="/e/m/${k}.jpg" muted loop playsinline preload="none" aria-label="Animação: ${X[k].n}"></video></div><ol>${X[k].c.map(c=>`<li>${c}</li>`).join('')}</ol></li>`).join('')+'</ul>').join('');
+const calma=matchMedia('(prefers-reduced-motion:reduce)').matches,V=document.querySelectorAll('video');
+if(calma||!('IntersectionObserver'in window))V.forEach(v=>v.controls=true);else{const o=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting?x.target.play().catch(()=>x.target.controls=true):x.target.pause()),{threshold:.4});V.forEach(v=>o.observe(v))}
+const ir=()=>{const e=document.getElementById(location.hash.slice(1));if(e)e.scrollIntoView()};ir();addEventListener('load',ir)}
+</script></body></html>
